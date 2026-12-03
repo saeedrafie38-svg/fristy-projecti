@@ -1,2 +1,2 @@
 # fristy-projecti
-my first project begin
+my_first_project_begin_in_front_end
